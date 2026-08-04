@@ -27,7 +27,7 @@ Building scalable web applications, AI-powered solutions, and solving real-world
 ## 🛠️ Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,firebase,typescript,javascript,python,java,cpp,git,github,vscode,postman,docker,tailwind" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,firebase,typescript,javascript,python,cpp,git,github,vscode,tailwind" />
 </p>
 
 ---
