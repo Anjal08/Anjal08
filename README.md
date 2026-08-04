@@ -34,6 +34,21 @@ Building scalable web applications, AI-powered solutions, and solving real-world
 
 ## 🚀 Featured Projects
 
+### 🎮 Arcade Nexus
+Modern web platform built using Next.js featuring automation tools and interactive user experiences.
+
+**Tech Stack:** Next.js • TypeScript • Node.js
+
+🔗 Repository: https://github.com/Anjal08/Arcade-nexus
+
+### 💻 AI Code Editor
+Real-time collaborative code editor with AI assistance and modern workspace features.
+
+**Tech Stack:** React • Node.js • WebSockets
+
+🔗 Repository: https://github.com/Anjal08/AI-Code-Editor
+
+
 ### 🤖 AI Resume Analyzer
 AI-powered resume analyzer that provides ATS scoring, resume feedback, skill gap analysis, and job matching using NLP.
 
@@ -61,14 +76,8 @@ End-to-end AI pipeline for podcast transcription, topic segmentation, semantic s
 
 ---
 
-### 💻 AI Code Editor
-Real-time collaborative code editor with AI assistance and modern workspace features.
 
-**Tech Stack:** React • Node.js • WebSockets
 
-🔗 Repository: https://github.com/Anjal08/AI-Code-Editor
-
----
 
 ### 🌦️ Dynamic Weather Dashboard
 Responsive weather dashboard with real-time weather information using OpenWeatherMap API.
@@ -76,17 +85,6 @@ Responsive weather dashboard with real-time weather information using OpenWeathe
 **Tech Stack:** JavaScript • HTML • CSS
 
 🔗 Repository: https://github.com/Anjal08/Dynamic-Weather-App
-
----
-
-### 🎮 Arcade Nexus
-Modern web platform built using Next.js featuring automation tools and interactive user experiences.
-
-**Tech Stack:** Next.js • TypeScript • Node.js
-
-🔗 Repository: https://github.com/Anjal08/Arcade-nexus
-
----
 
 ## 🏆 Experience & Certifications
 
@@ -109,25 +107,6 @@ Modern web platform built using Next.js featuring automation tools and interacti
 
 ---
 
-## 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Anjal08&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Anjal08&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
 
 ## 🌱 Currently Learning
 
@@ -145,19 +124,19 @@ Modern web platform built using Next.js featuring automation tools and interacti
 
 <p align="center">
 
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/anjali-p-a2ba1419b">
 <img src="https://skillicons.dev/icons?i=linkedin" width="48"/>
 </a>
 
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://myportfolio-mu-self.vercel.app/">
 <img src="https://img.icons8.com/fluency/48/domain.png"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:patelanjali0801@gmail.com">
 <img src="https://img.icons8.com/fluency/48/gmail-new.png"/>
 </a>
 
-<a href="YOUR_RESUME_URL">
+<a href="https://drive.google.com/file/d/14dxukeHwz3hV1uve_wHaUzkbIF4_3Cd5/view?usp=drivesdk">
 <img src="https://img.icons8.com/fluency/48/resume.png"/>
 </a>
 
