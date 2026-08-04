@@ -1,101 +1,91 @@
 <h1 align="center">Hi 👋, I'm Anjali Patel</h1>
 
 <h3 align="center">
-Full Stack Developer • AI Enthusiast • Computer Science Student
+Full Stack Developer • AI Enthusiast • Building AI-Powered Web Applications
 </h3>
 
 <p align="center">
-Building scalable web applications, AI-powered solutions, and solving real-world problems using modern technologies.
+Passionate about creating scalable full-stack applications and integrating AI into products that solve real-world problems.
 </p>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+Enthusiast;React+%7C+Next.js+%7C+Node.js;Building+Real-World+Projects;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&color=3B82F6&lines=Full+Stack+Developer;AI+Enthusiast;React+%7C+Next.js+%7C+Node.js;Building+Real-World+Projects;Always+Learning+Something+New"/>
 </p>
-
----
-
-## 👩‍💻 About Me
-
-- 🎓 Final Year B.Tech Computer Science Student
-- 🚀 Passionate about Full Stack Development & Artificial Intelligence
-- 💡 Building scalable web applications using modern technologies
-- 🌱 Currently learning **System Design, DSA, Cloud Computing & Generative AI**
-- 🤝 Open to **Software Engineer**, **Full Stack Developer**, and **AI Developer** opportunities
-
----
-
-## 🛠️ Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,firebase,typescript,javascript,python,cpp,git,github,vscode,tailwind" />
+
+<a href="https://www.linkedin.com/in/anjali-p-a2ba1419b">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="https://myportfolio-mu-self.vercel.app/">
+<img src="https://img.icons8.com/fluency/48/domain.png"/>
+</a>
+
+<a href="mailto:patelanjali0801@gmail.com">
+<img src="https://img.icons8.com/fluency/48/gmail-new.png"/>
+</a>
+
+<a href="https://drive.google.com/file/d/14dxukeHwz3hV1uve_wHaUzkbIF4_3Cd5/view">
+<img src="https://img.icons8.com/fluency/48/resume.png"/>
+</a>
+
 </p>
 
 ---
 
-## 🚀 Featured Projects
+# 💫 About Me
 
-### 🎮 Arcade Nexus
-Modern web platform built using Next.js featuring automation tools and interactive user experiences.
+🎓 B.Tech Computer Science Graduate
 
-**Tech Stack:** Next.js • TypeScript • Node.js
+💻 Passionate about Full Stack Development & Artificial Intelligence
 
-🔗 Repository: https://github.com/Anjal08/Arcade-nexus
+🚀 Building scalable web applications with React, Next.js, Node.js and MongoDB
 
-### 💻 AI Code Editor
-Real-time collaborative code editor with AI assistance and modern workspace features.
+🧠 Exploring Generative AI, System Design and Cloud Computing
 
-**Tech Stack:** React • Node.js • WebSockets
+🌱 Always learning and building practical projects
 
-🔗 Repository: https://github.com/Anjal08/AI-Code-Editor
-
-
-### 🤖 AI Resume Analyzer
-AI-powered resume analyzer that provides ATS scoring, resume feedback, skill gap analysis, and job matching using NLP.
-
-**Tech Stack:** TypeScript • React • Node.js • NLP
-
-🔗 Repository: https://github.com/Anjal08/AI-Resume-Analyzer
+🤝 Open to Software Engineer, Full Stack and AI Developer opportunities
 
 ---
 
-### 🛒 Smart Grocery AI
-AI-powered grocery management platform with receipt scanning, inventory tracking, and intelligent shopping recommendations.
+# 🚀 Tech Stack
 
-**Tech Stack:** React • Node.js • MongoDB • Gemini AI
+<p align="center">
 
-🔗 Repository: https://github.com/Anjal08/Smart-Grocery-AI
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,firebase,typescript,javascript,python,cpp,git,github,vscode,tailwind,docker"/>
 
----
-
-### 🎙️ Podcast AI Intelligence Platform
-End-to-end AI pipeline for podcast transcription, topic segmentation, semantic search, and AI-powered Q&A.
-
-**Tech Stack:** Python • Whisper • NLP • RAG
-
-🔗 Repository: https://github.com/Anjal08/Podcast-AI-Intelligence-Platform
+</p>
 
 ---
 
+# 🌟 Featured Projects
 
-
-
-### 🌦️ Dynamic Weather Dashboard
-Responsive weather dashboard with real-time weather information using OpenWeatherMap API.
-
-**Tech Stack:** JavaScript • HTML • CSS
-
-🔗 Repository: https://github.com/Anjal08/Dynamic-Weather-App
-
-## 🏆 Experience & Certifications
-
-- ☁️ Google Cloud Arcade Facilitator (Cohort 2)
-- 🎓 IBM SkillsBuild Front-End Internship
-- 💼 Full Stack Development Internship
-- 🏅 Oracle Generative AI Professional Certified
+| Project | Description |
+|---------|-------------|
+| 🤖 **[AI Resume Analyzer](https://github.com/Anjal08/AI-Resume-Analyzer)** | ATS Resume Analysis, Resume Feedback and Job Match using NLP |
+| 🛒 **[Smart Grocery AI](https://github.com/Anjal08/Smart-Grocery-AI)** | AI Grocery Assistant with Receipt Scanner, Inventory Tracking and Gemini AI |
+| 🎙️ **[Podcast AI Intelligence Platform](https://github.com/Anjal08/Podcast-AI-Intelligence-Platform)** | AI Podcast Transcription, Topic Segmentation and Semantic Search |
+| 💻 **[AI Code Editor](https://github.com/Anjal08/AI-Code-Editor)** | Real-Time Collaborative Code Editor with AI Assistance |
+| 🎮 **[Arcade Nexus](https://github.com/Anjal08/Arcade-nexus)** | Modern Web Platform built with Next.js and TypeScript |
+| 🌦️ **[Dynamic Weather Dashboard](https://github.com/Anjal08/Dynamic-Weather-App)** | Responsive Weather Dashboard using OpenWeatherMap API |
 
 ---
 
-## 📊 GitHub Statistics
+# 🏆 Experience
+
+☁️ Google Cloud Arcade Facilitator (Cohort 2)
+
+💼 Full Stack Development Internship
+
+🎓 IBM SkillsBuild Front-End Internship
+
+🏅 Oracle Generative AI Professional Certified
+
+---
+
+# 📈 GitHub Stats
 
 <p align="center">
 
@@ -107,37 +97,46 @@ Responsive weather dashboard with real-time weather information using OpenWeathe
 
 ---
 
+# 🔥 GitHub Streak
 
-## 🌱 Currently Learning
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=Anjal08&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🌱 Currently Learning
 
 - Advanced React
 - Next.js
 - System Design
-- Data Structures & Algorithms
 - Cloud Computing
-- Generative AI
 - Docker
+- Data Structures & Algorithms
+- Generative AI
 
 ---
 
-## 📫 Connect With Me
+# 📫 Let's Connect
 
 <p align="center">
 
 <a href="https://www.linkedin.com/in/anjali-p-a2ba1419b">
-<img src="https://skillicons.dev/icons?i=linkedin" width="48"/>
+LinkedIn
 </a>
-
+•
 <a href="https://myportfolio-mu-self.vercel.app/">
-<img src="https://img.icons8.com/fluency/48/domain.png"/>
+Portfolio
 </a>
-
+•
 <a href="mailto:patelanjali0801@gmail.com">
-<img src="https://img.icons8.com/fluency/48/gmail-new.png"/>
+Email
 </a>
-
-<a href="https://drive.google.com/file/d/14dxukeHwz3hV1uve_wHaUzkbIF4_3Cd5/view?usp=drivesdk">
-<img src="https://img.icons8.com/fluency/48/resume.png"/>
+•
+<a href="https://drive.google.com/file/d/14dxukeHwz3hV1uve_wHaUzkbIF4_3Cd5/view">
+Resume
 </a>
 
 </p>
@@ -146,12 +145,12 @@ Responsive weather dashboard with real-time weather information using OpenWeathe
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Anjal08&label=Profile%20Views&color=0e75b6&style=flat"/>
+<img src="https://komarev.com/ghpvc/?username=Anjal08&style=for-the-badge&color=blue"/>
 
 </p>
 
----
-
 <h3 align="center">
-⭐ Thanks for visiting my profile! ⭐
+
+⭐ Thanks for visiting my profile! Let's build something amazing together. ⭐
+
 </h3>
