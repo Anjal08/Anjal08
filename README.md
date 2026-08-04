@@ -63,7 +63,14 @@ Building modern web applications with React, Next.js, Node.js and AI to solve re
 
 </p>
 ---
-# 🌟 Featured Projects
+
+🌟 Featured Projects
+---
+### 🎮 [Arcade Nexus](https://github.com/Anjal08/Arcade-nexus)
+
+Modern web platform built using Next.js, TypeScript and Node.js.
+
+---
 
 ### 🤖 [AI Resume Analyzer](https://github.com/Anjal08/AI-Resume-Analyzer)
 
@@ -86,14 +93,6 @@ AI-powered transcription, topic segmentation and semantic search platform.
 ### 💻 [AI Code Editor](https://github.com/Anjal08/AI-Code-Editor)
 
 Real-time collaborative code editor with AI assistance.
-
----
-
-### 🎮 [Arcade Nexus](https://github.com/Anjal08/Arcade-nexus)
-
-Modern web platform built using Next.js, TypeScript and Node.js.
-
----
 
 ### 🌦️ [Dynamic Weather Dashboard](https://github.com/Anjal08/Dynamic-Weather-App)
 
