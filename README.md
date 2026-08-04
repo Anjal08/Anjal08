@@ -1,7 +1,3 @@
-<!-- ========================================================= -->
-<!--                     GITHUB PROFILE README                  -->
-<!-- ========================================================= -->
-
 <!-- Banner -->
 <p align="center">
   <img src="YOUR_BANNER_URL" alt="Anjali Patel Banner" width="100%">
@@ -12,7 +8,7 @@
 <h1 align="center">Hi 👋, I'm Anjali Patel</h1>
 
 <h3 align="center">
-Full Stack Developer • AI Enthusiast • Open Source Learner
+Full Stack Developer • AI Enthusiast • Building AI-Powered Web Applications
 </h3>
 
 <p align="center">
@@ -59,41 +55,14 @@ Building modern web applications with React, Next.js, Node.js and AI to solve re
 - 🤝 Open to **Software Engineer**, **Full Stack Developer**, and **AI Developer** opportunities
 
 ---
+# 🚀 Tech Stack
 
-# 🛠️ Tech Stack
+<p align="center">
 
-### 🚀 Frontend
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,firebase,typescript,javascript,python,cpp,git,github,vscode,tailwind,docker"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind" />
 </p>
-
-### ⚙️ Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### 🗄️ Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,firebase" />
-</p>
-
-### 🤖 AI & Programming
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp" />
-</p>
-
-### 🧰 Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman" />
-</p>
-
 ---
-
 # 🌟 Featured Projects
 
 ### 🤖 [AI Resume Analyzer](https://github.com/Anjal08/AI-Resume-Analyzer)
