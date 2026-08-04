@@ -1,33 +1,48 @@
+<!-- ========================================================= -->
+<!--                     GITHUB PROFILE README                  -->
+<!-- ========================================================= -->
+
+<!-- Banner -->
+<p align="center">
+  <img src="YOUR_BANNER_URL" alt="Anjali Patel Banner" width="100%">
+</p>
+
+<!-- Heading -->
+
 <h1 align="center">Hi 👋, I'm Anjali Patel</h1>
 
 <h3 align="center">
-Full Stack Developer • AI Enthusiast • Building AI-Powered Web Applications
+Full Stack Developer • AI Enthusiast • Open Source Learner
 </h3>
 
 <p align="center">
-Passionate about creating scalable full-stack applications and integrating AI into products that solve real-world problems.
+Building modern web applications with React, Next.js, Node.js and AI to solve real-world problems.
 </p>
 
+<!-- Typing Animation -->
+
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&color=3B82F6&lines=Full+Stack+Developer;AI+Enthusiast;React+%7C+Next.js+%7C+Node.js;Building+Real-World+Projects;Always+Learning+Something+New"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=750&color=3B82F6&lines=Full+Stack+Developer;AI+Enthusiast;React+%7C+Next.js+%7C+Node.js;Building+Real-World+Projects;Always+Learning+Something+New"/>
 </p>
+
+<!-- Social Links -->
 
 <p align="center">
 
 <a href="https://www.linkedin.com/in/anjali-p-a2ba1419b">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://myportfolio-mu-self.vercel.app/">
-<img src="https://img.icons8.com/fluency/48/domain.png"/>
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 <a href="mailto:patelanjali0801@gmail.com">
-<img src="https://img.icons8.com/fluency/48/gmail-new.png"/>
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://drive.google.com/file/d/14dxukeHwz3hV1uve_wHaUzkbIF4_3Cd5/view">
-<img src="https://img.icons8.com/fluency/48/resume.png"/>
+<img src="https://img.shields.io/badge/Resume-2563EB?style=for-the-badge"/>
 </a>
 
 </p>
@@ -36,86 +51,103 @@ Passionate about creating scalable full-stack applications and integrating AI in
 
 # 💫 About Me
 
-🎓 B.Tech Computer Science Graduate
-
-💻 Passionate about Full Stack Development & Artificial Intelligence
-
-🚀 Building scalable web applications with React, Next.js, Node.js and MongoDB
-
-🧠 Exploring Generative AI, System Design and Cloud Computing
-
-🌱 Always learning and building practical projects
-
-🤝 Open to Software Engineer, Full Stack and AI Developer opportunities
+- 🎓 B.Tech Computer Science Graduate
+- 💻 Passionate about Full Stack Development & Artificial Intelligence
+- 🚀 Building scalable applications using **React, Next.js, Node.js & MongoDB**
+- 🤖 Exploring **Generative AI, System Design & Cloud Computing**
+- 🌱 I enjoy solving real-world problems through technology
+- 🤝 Open to **Software Engineer**, **Full Stack Developer**, and **AI Developer** opportunities
 
 ---
 
-# 🚀 Tech Stack
+# 🛠️ Tech Stack
 
-<p align="center">
+### 🚀 Frontend
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,firebase,typescript,javascript,python,cpp,git,github,vscode,tailwind,docker"/>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind" />
+</p>
 
+### ⚙️ Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### 🗄️ Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=mongodb,firebase" />
+</p>
+
+### 🤖 AI & Programming
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp" />
+</p>
+
+### 🧰 Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,postman" />
 </p>
 
 ---
 
 # 🌟 Featured Projects
 
-| Project | Description |
-|---------|-------------|
-| 🤖 **[AI Resume Analyzer](https://github.com/Anjal08/AI-Resume-Analyzer)** | ATS Resume Analysis, Resume Feedback and Job Match using NLP |
-| 🛒 **[Smart Grocery AI](https://github.com/Anjal08/Smart-Grocery-AI)** | AI Grocery Assistant with Receipt Scanner, Inventory Tracking and Gemini AI |
-| 🎙️ **[Podcast AI Intelligence Platform](https://github.com/Anjal08/Podcast-AI-Intelligence-Platform)** | AI Podcast Transcription, Topic Segmentation and Semantic Search |
-| 💻 **[AI Code Editor](https://github.com/Anjal08/AI-Code-Editor)** | Real-Time Collaborative Code Editor with AI Assistance |
-| 🎮 **[Arcade Nexus](https://github.com/Anjal08/Arcade-nexus)** | Modern Web Platform built with Next.js and TypeScript |
-| 🌦️ **[Dynamic Weather Dashboard](https://github.com/Anjal08/Dynamic-Weather-App)** | Responsive Weather Dashboard using OpenWeatherMap API |
+### 🤖 [AI Resume Analyzer](https://github.com/Anjal08/AI-Resume-Analyzer)
+
+AI-powered resume analyzer providing ATS score, resume feedback and job matching using NLP.
 
 ---
 
-# 🏆 Experience
+### 🛒 [Smart Grocery AI](https://github.com/Anjal08/Smart-Grocery-AI)
 
-☁️ Google Cloud Arcade Facilitator (Cohort 2)
-
-💼 Full Stack Development Internship
-
-🎓 IBM SkillsBuild Front-End Internship
-
-🏅 Oracle Generative AI Professional Certified
+Smart grocery management platform featuring receipt scanning, inventory tracking and Gemini AI.
 
 ---
 
-# 📈 GitHub Stats
+### 🎙️ [Podcast AI Intelligence Platform](https://github.com/Anjal08/Podcast-AI-Intelligence-Platform)
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Anjal08&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anjal08&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
+AI-powered transcription, topic segmentation and semantic search platform.
 
 ---
 
-# 🔥 GitHub Streak
+### 💻 [AI Code Editor](https://github.com/Anjal08/AI-Code-Editor)
 
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Anjal08&theme=tokyonight&hide_border=true"/>
-
-</p>
+Real-time collaborative code editor with AI assistance.
 
 ---
 
-# 🌱 Currently Learning
+### 🎮 [Arcade Nexus](https://github.com/Anjal08/Arcade-nexus)
 
-- Advanced React
-- Next.js
-- System Design
-- Cloud Computing
-- Docker
-- Data Structures & Algorithms
-- Generative AI
+Modern web platform built using Next.js, TypeScript and Node.js.
+
+---
+
+### 🌦️ [Dynamic Weather Dashboard](https://github.com/Anjal08/Dynamic-Weather-App)
+
+Responsive weather dashboard using the OpenWeatherMap API.
+
+---
+
+# 🏆 Experience & Certifications
+
+- ☁️ Google Cloud Arcade Facilitator (Cohort 2)
+- 💼 Full Stack Development Internship
+- 🎓 IBM SkillsBuild Front-End Internship
+- 🏅 Oracle Generative AI Professional Certified
+
+---
+
+# 🚀 Currently Working On
+
+- 🤖 AI-powered Developer Tools
+- ⚛️ Advanced React & Next.js
+- 🏗️ System Design
+- ☁️ Cloud Computing
+- 📚 Data Structures & Algorithms
 
 ---
 
@@ -124,19 +156,15 @@ Passionate about creating scalable full-stack applications and integrating AI in
 <p align="center">
 
 <a href="https://www.linkedin.com/in/anjali-p-a2ba1419b">
-LinkedIn
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin"/>
 </a>
-•
+
 <a href="https://myportfolio-mu-self.vercel.app/">
-Portfolio
+<img src="https://img.shields.io/badge/Portfolio-Visit-black?style=flat-square&logo=vercel"/>
 </a>
-•
+
 <a href="mailto:patelanjali0801@gmail.com">
-Email
-</a>
-•
-<a href="https://drive.google.com/file/d/14dxukeHwz3hV1uve_wHaUzkbIF4_3Cd5/view">
-Resume
+<img src="https://img.shields.io/badge/Email-Send-red?style=flat-square&logo=gmail"/>
 </a>
 
 </p>
@@ -145,12 +173,17 @@ Resume
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Anjal08&style=for-the-badge&color=blue"/>
+<img src="https://komarev.com/ghpvc/?username=Anjal08&style=for-the-badge&color=0E75B6"/>
 
 </p>
 
-<h3 align="center">
+---
 
-⭐ Thanks for visiting my profile! Let's build something amazing together. ⭐
+<p align="center">
 
+💙 Thanks for visiting my profile!
+
+If you like my work, feel free to ⭐ my repositories or connect with me.
+
+</p>
 </h3>
