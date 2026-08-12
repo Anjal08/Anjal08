@@ -72,7 +72,7 @@ Modern web platform built using Next.js, TypeScript and Node.js.
 
 ---
 
-### 🤖 [AI Resume Analyzer](https://github.com/Anjal08/AI-Resume-Analyzer)
+### 🤖 [AI Resume Analyzer](https://github.com/Anjal08/Resume-Analyzer)
 
 AI-powered resume analyzer providing ATS score, resume feedback and job matching using NLP.
 
