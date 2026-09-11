@@ -66,39 +66,30 @@ Building modern web applications with React, Next.js, Node.js and AI to solve re
 
 🌟 Featured Projects
 ---
-### 🎮 [Arcade Nexus](https://github.com/Anjal08/Arcade-nexus)
-
-Modern web platform built using Next.js, TypeScript and Node.js.
-
----
-
-### 🤖 [AI Resume Analyzer](https://github.com/Anjal08/Resume-Analyzer)
-
-AI-powered resume analyzer providing ATS score, resume feedback and job matching using NLP.
-
----
-
-### 🛒 [Smart Grocery AI](https://github.com/Anjal08/Smart-Grocery-AI)
-
-Smart grocery management platform featuring receipt scanning, inventory tracking and Gemini AI.
-
----
-
-### 🎙️ [Podcast AI Intelligence Platform](https://github.com/Anjal08/Podcast-AI-Intelligence-Platform)
-
-AI-powered transcription, topic segmentation and semantic search platform.
-
----
 
 ### 💻 [AI Code Editor](https://github.com/Anjal08/AI-Code-Editor)
 
 Real-time collaborative code editor with AI assistance.
 
-### 🌦️ [Dynamic Weather Dashboard](https://github.com/Anjal08/Dynamic-Weather-App)
+### 🎙️ [Podcast AI Intelligence Platform](https://github.com/Anjal08/Podcast-AI-Intelligence-Platform)
 
-Responsive weather dashboard using the OpenWeatherMap API.
+AI-powered transcription, topic segmentation and semantic search platform.
 
----
+### 🎮 [Arcade Nexus](https://github.com/Anjal08/Arcade-nexus)
+
+Modern web platform built using Next.js, TypeScript and Node.js.
+
+### 🤖 [AI Resume Analyzer](https://github.com/Anjal08/Resume-Analyzer)
+
+AI-powered resume analyzer providing ATS score, resume feedback and job matching using NLP.
+
+### 🛒 [Smart Grocery AI](https://github.com/Anjal08/Smart-Grocery-AI)
+
+Smart grocery management platform featuring receipt scanning, inventory tracking and Gemini AI.
+
+### 🤝 [B2B Trust Network](https://github.com/Anjal08/-b2b-trust-network)
+
+Comprehensive React Native mobile application for B2B commerce, featuring product catalogs, order management, and secure authentication powered by Expo and Supabase.
 
 # 🏆 Experience & Certifications
 
