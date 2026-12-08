@@ -37,7 +37,7 @@ Building modern web applications with React, Next.js, Node.js and AI to solve re
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://drive.google.com/file/d/14dxukeHwz3hV1uve_wHaUzkbIF4_3Cd5/view">
+<a href="https://drive.google.com/file/d/1RiogakX1wFijIuNu2QyybZpGCYFvHodp/view?usp=drivesdk">
 <img src="https://img.shields.io/badge/Resume-2563EB?style=for-the-badge"/>
 </a>
 
